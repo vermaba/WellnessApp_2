@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WellnessApp_2.MainPage"
+             Title="WellnessApp_2">
+
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image x:Name="MaleImage" Source="male.png" Grid.Column="0">
+                <Image.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnMaleTapped" />
+                </Image.GestureRecognizers>
+            </Image>
+            <Image x:Name="FemaleImage" Source="female.png" Grid.Column="1">
+                <Image.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnFemaleTapped" />
+                </Image.GestureRecognizers>
+            </Image>
+
+            <Label Text="Sleep Hours" />
+            <Slider x:Name="SleepSlider" Minimum="0" Maximum="12" Value="7" ValueChanged="OnSliderChanged" />
+            <Label x:Name="SleepLabel" Text="7.0 h" />
+
+            <Label Text="Stress Level" />
+            <Slider x:Name="StressSlider" Minimum="0" Maximum="10" Value="4" ValueChanged="OnSliderChanged" />
+            <Label x:Name="StressLabel" Text="4" />
+
+            <Label Text="Activity Minutes" />
+            <Slider x:Name="ActivitySlider" Minimum="0" Maximum="120" Value="30" ValueChanged="OnSliderChanged" />
+            <Label x:Name="ActivityLabel" Text="30 min" />
+
+            <Button Text="Next" Clicked="OnNextClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

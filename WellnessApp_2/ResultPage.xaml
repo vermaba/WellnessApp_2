@@ -1,0 +1,14 @@
+<ContentPage  xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WellnessApp_2.ResultPage"
+             Title="WellnessApp_2">
+
+    <StackLayout Padding="20" Spacing="15">
+        <Label Text="Your Wellness Score:" FontSize="Large" HorizontalOptions="Center" />
+        <Label x:Name="ScoreLabel" FontSize="48" HorizontalOptions="Center" />
+        <Label x:Name="StatusLabel" FontSize="Medium" HorizontalOptions="Center" />
+
+        <Button Text="Recommendations" Clicked="OnRecommendationsClicked" />
+        <Button Text="Back to Inputs" Clicked="OnBackClicked" />
+    </StackLayout>
+</ContentPage>
